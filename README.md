@@ -1,59 +1,114 @@
-# RealtimeChatApp
+# Realtime Chat Application using Angular and Supabase
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.
+Student Name: Putri Nursyazwani  
+Student ID: [ISI STUDENT ID]  
+Group: [ISI GROUP]  
+Course: ICT602  
+Lecturer: [ISI NAMA LECTURER]  
 
-## Development server
+---
 
-To start a local development server, run:
+## Project Overview
+This project is a Realtime Chat Application developed using Angular as the frontend framework and Supabase as the backend service. The application allows users to authenticate using Google Sign-In and send chat messages that are displayed immediately on the user interface. All messages are stored in the Supabase database for persistence and backend verification.
 
-```bash
-ng serve
-```
+The project was developed as part of an individual lab assignment to demonstrate understanding of frontend development, backend-as-a-service integration, authentication mechanisms, and realtime-style message handling.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+## Objectives
+The objectives of this project are:
+- To develop a functional chat application using Angular.
+- To implement Google authentication for secure user login.
+- To store chat messages in a backend database using Supabase.
+- To demonstrate understanding of frontend and backend integration.
+- To document the project clearly using GitHub and README documentation.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
-```
+## System Architecture
+The system consists of two main components:
+1. Frontend Application  
+   - Built using Angular.
+   - Provides the user interface for login and chat interaction.
+   - Handles user input and displays messages on the screen.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+2. Backend Services  
+   - Supabase is used as the backend-as-a-service platform.
+   - Supabase Authentication manages Google OAuth login.
+   - Supabase Database (PostgreSQL) stores chat messages.
 
-```bash
-ng generate --help
-```
+The frontend communicates with Supabase using the Supabase JavaScript client library.
 
-## Building
+---
 
-To build the project run:
+## Features Implemented
+- Google Sign-In Authentication using Supabase Auth.
+- Chat interface with message input and send button.
+- Immediate display of messages on the user interface after sending.
+- Persistent storage of messages in Supabase database.
+- Secure use of public anon API key for frontend access.
 
-```bash
-ng build
-```
+---
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Technologies Used
+- Angular  
+- Supabase  
+- TypeScript  
+- HTML  
+- CSS  
+- Node.js  
+- npm  
 
-## Running unit tests
+---
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Installation and Running the Project
+To run this project locally, follow these steps:
 
-```bash
-ng test
-```
+Clone the GitHub repository to your local machine.  
+Install the required dependencies using npm.  
+Start the Angular development server.  
+Open the application in a web browser.
 
-## Running end-to-end tests
+Commands used:
+- npm install  
+- ng serve  
 
-For end-to-end (e2e) testing, run:
+The application can be accessed at:
+http://localhost:4200
 
-```bash
-ng e2e
-```
+---
+
+## Supabase Configuration
+Supabase is used to handle authentication and database services.
+
+- Google OAuth authentication is enabled using Supabase Auth.
+- User login details are stored in the Supabase authentication system.
+- Chat messages are stored in the messages table in the Supabase database.
+- The public anon key is used for frontend integration, following Supabase security guidelines.
+
+---
+
+## Challenges and Learning Outcome
+During the development of this project, several challenges were encountered, particularly in configuring Angular standalone components, resolving module import errors, and setting up Google authentication using Supabase. Debugging these issues required careful understanding of Angular component structure and Supabase configuration.
+
+Through this project, valuable learning outcomes were achieved, including improved understanding of frontend-backend communication, authentication flow, asynchronous API handling, and proper project documentation using GitHub. The project strengthened practical skills in building modern web applications.
+
+---
+
+## GitHub Repository
+https://github.com/pnursyazwani/realtime-chat-app-angular-supabase
+
+---
+
+## Conclusion
+In conclusion, this project successfully demonstrates the development of a realtime chat application using Angular and Supabase. The application meets all lab requirements by implementing authentication, chat functionality, and database storage. This project provides a solid foundation for understanding full-stack web application development.
 
 Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
-## Additional Resources
+git add README.md
+git commit -m "Add complete README documentation"
+git push
+
+
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
