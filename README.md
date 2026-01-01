@@ -1,10 +1,10 @@
 # Realtime Chat Application using Angular and Supabase
 
-Student Name: Putri Nursyazwani  
-Student ID: [ISI STUDENT ID]  
-Group: [ISI GROUP]  
+Student Name: Putri Nursyazwani binti Mohd Amrun
+Student ID: 2024236172
+Group: T5CDCS2703B
 Course: ICT602  
-Lecturer: [ISI NAMA LECTURER]  
+Lecturer: Sir Muhammad Atif bin Ramlan
 
 ---
 
